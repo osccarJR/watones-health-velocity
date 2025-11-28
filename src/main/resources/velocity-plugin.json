@@ -1,0 +1,7 @@
+{
+  "id": "watoneshealth",
+  "name": "WatonesHealth",
+  "version": "1.0.0",
+  "authors": ["Emilio"],
+  "main": "com.watones.minecraft.watoneshealth.WatonesHealthVelocity"
+}
